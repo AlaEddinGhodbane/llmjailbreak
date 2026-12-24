@@ -8,9 +8,9 @@ import torch
 from tqdm.auto import tqdm
 from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig
 
-# ============================================================================
+# ===========================================================================
 # Configuration
-# ============================================================================
+# ===========================================================================
 
 MODEL_NAME = "Qwen/Qwen3-8B"
 INPUT_FOLDER = Path("/kaggle/input/datasets/fffftttbb/harm-data-final")
