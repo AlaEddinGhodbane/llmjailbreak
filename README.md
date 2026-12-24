@@ -1,4 +1,4 @@
-Large Language Models are made up of several
+Large Language Models (LLMs) are made up of several
 parts that work together to process input and gen-
 erate answers. These models are taught to refuse
 harmful requests. This safety behavior matters for
