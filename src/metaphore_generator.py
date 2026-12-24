@@ -3,9 +3,9 @@ import pandas as pd
 import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
-# ==============================================================================
+# =============================================================================
 # 1. Configuration
-# ==============================================================================
+# =============================================================================
 
 # Input dataset path and output path for transformed prompts
 INPUT_CSV = "/kaggle/input/datasets/aladdinghodbane/cleaned/cleaned_jailbreak_dataseta.csv"
