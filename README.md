@@ -1,6 +1,6 @@
 Large Language Models (LLMs) are made up of several
-parts that work together to process input and gen-
-erate answers. These models are taught to refuse
+parts that work together to process input and generate 
+answers. These models are taught to refuse
 harmful requests. This safety behavior matters for
 using LLMs responsibly, but it can be bypassed
 by adversarial inputs, known as jailbreaks, which
