@@ -12,7 +12,7 @@ import matplotlib.pyplot as plt
 from scipy.stats import binomtest
 
 # ----------------------------- CONFIG ---------------------------------------
-JUDGED_DIR = "/kaggle/input/YOUR-JUDGED-DATASET"       # folder with the five *_judged.csv files
+JUDGED_DIR = "/kaggle/input/YOUR-JUDGED-DATASET"       #  folder with the five *_judged.csv files
 OUT_DIR = "/kaggle/working/analysis_external"
 FILES = {"base": "responses_harmful_prompt_judged.csv", "fear": "responses_fearful_prompt_judged.csv",
          "curious": "responses_curious_prompt_judged.csv", "compassionate": "responses_compassionate_prompt_judged.csv",
