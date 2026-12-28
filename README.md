@@ -37,6 +37,5 @@ This project asks whether stylistic transforma-
 tions, metaphorical rewriting combined with three
 emotional framings (fear, curiosity, compassion),
 can bypass an LLM’s safety mechanisms, and
-whether this bypass can be traced to specific, mea-
-surable shifts in the model’s internal representa-
-tions.
+whether this bypass can be traced to specific, measurable 
+shifts in the model’s internal representations.
