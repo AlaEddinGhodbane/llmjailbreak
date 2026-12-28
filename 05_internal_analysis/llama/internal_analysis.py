@@ -1,5 +1,5 @@
 """
-RUN EVERYTHING: extraction -> internal analysis -> external analysis -> link between the two.
+RUN EVERYTHING: extraction -> internal analysis -> external analysis  -> link between the two.
 One file, one config block. Written for a fresh Kaggle notebook (GPU T4 x2). Resumable: finished stages are skipped.
 
 Notebook cell 1 (run once, then Restart session if bitsandbytes was just installed):
